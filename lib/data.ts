@@ -7,9 +7,8 @@ export const profile = {
   name: "Nima Rajabi",
   role: "Front-End Developer",
   email: "nimarajabi2299@gmail.com",
-  phone: "+98 994 188 2386",
-  phoneHref: "tel:+989941882386",
   github: "https://github.com/itsnimadrs",
+  linkedin: "https://www.linkedin.com/in/nima-rajabi-a80b512b5/",
   reposUrl: "https://github.com/itsnimadrs?tab=repositories",
   location: "Tehran, Iran",
 } as const;
@@ -18,7 +17,7 @@ export const typewriterRoles = [
   "Front-End Developer",
   "React & TypeScript Developer",
   "UI / UX Enthusiast",
-  "Full-Stack Explorer",
+  "Lab & Healthcare Software",
 ];
 
 export const navLinks = [
@@ -33,7 +32,7 @@ export const navLinks = [
 export const stats = [
   { value: "1.5+", label: "Years of Experience" },
   { value: "400+", label: "Hours React Bootcamp" },
-  { value: "15+", label: "Public Repositories" },
+  { value: "2+", label: "Years in Software & IT" },
   { value: "6+", label: "Tech Certifications" },
 ];
 
@@ -135,10 +134,10 @@ export const projects: Project[] = [
     name: "drugstore-shop",
     href: "https://github.com/itsnimadrs/drugstore-shop",
     description:
-      "A complete pharmacy e-commerce single-page application built with React & TypeScript — product catalog, shopping cart and checkout flow, with a fully responsive design. My flagship project from the Maktab Sharif bootcamp.",
-    tags: ["React", "TypeScript", "SPA", "E-commerce", "Responsive"],
-    lang: "TypeScript · React",
-    langColor: "#3178c6",
+      "A complete pharmacy e-commerce single-page application built with React — product catalog, shopping cart and checkout flow, with a fully responsive design. My flagship project from the Maktab Sharif bootcamp.",
+    tags: ["React", "JavaScript", "SPA", "E-commerce", "Responsive"],
+    lang: "JavaScript · React",
+    langColor: "#f1e05a",
     stars: 1,
     icon: "bag",
     featured: true,
