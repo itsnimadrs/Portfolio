@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { profile, typewriterRoles } from "@/lib/data";
-import { ArrowDownIcon, GithubIcon, MailIcon, PhoneIcon, ReposIcon } from "./Icons";
+import { ArrowDownIcon, GithubIcon, MailIcon, LinkedinIcon, ReposIcon } from "./Icons";
 
 export default function Hero() {
   const typedRef = useRef<HTMLSpanElement>(null);
@@ -80,8 +80,8 @@ export default function Hero() {
             <a href={`mailto:${profile.email}`} aria-label="Email" title="Email">
               <MailIcon />
             </a>
-            <a href={profile.phoneHref} aria-label="Phone" title="Phone">
-              <PhoneIcon />
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <LinkedinIcon />
             </a>
             <a href={profile.reposUrl} target="_blank" rel="noopener noreferrer" aria-label="Repositories" title="All repositories">
               <ReposIcon />

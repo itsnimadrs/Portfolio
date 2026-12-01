@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
 import { profile } from "@/lib/data";
-import { GithubIcon, MailIcon, PhoneIcon, PinIcon, SendIcon } from "./Icons";
+import { GithubIcon, MailIcon, LinkedinIcon, PinIcon, SendIcon } from "./Icons";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
@@ -56,12 +56,12 @@ export default function Contact() {
             <span className="cv">{profile.email}</span>
             <CopyEmailButton />
           </a>
-          <a className="ccard" href={profile.phoneHref}>
+          <a className="ccard" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
             <div className="ci">
-              <PhoneIcon />
+              <LinkedinIcon />
             </div>
-            <span className="ck">Phone</span>
-            <span className="cv">{profile.phone}</span>
+            <span className="ck">LinkedIn</span>
+            <span className="cv">Nima Rajabi</span>
           </a>
           <a className="ccard" href={profile.github} target="_blank" rel="noopener noreferrer">
             <div className="ci">
