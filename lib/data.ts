@@ -17,7 +17,7 @@ export const typewriterRoles = [
   "Front-End Developer",
   "React & TypeScript Developer",
   "UI / UX Enthusiast",
-  "Lab & Healthcare Software",
+  "Full-Stack Explorer",
 ];
 
 export const navLinks = [
@@ -32,7 +32,7 @@ export const navLinks = [
 export const stats = [
   { value: "1.5+", label: "Years of Experience" },
   { value: "400+", label: "Hours React Bootcamp" },
-  { value: "2+", label: "Years in Software & IT" },
+  { value: "15+", label: "Public Repositories" },
   { value: "6+", label: "Tech Certifications" },
 ];
 
