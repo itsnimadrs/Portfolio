@@ -3,7 +3,7 @@
 Personal portfolio website built with **Next.js 15 (App Router) + TypeScript**, deployed as a
 static site to GitHub Pages.
 
-**Live:** https://itsnimadrs.github.io
+**Live:** https://itsnimadrs.github.io/Portfolio/
 
 ## Features
 
