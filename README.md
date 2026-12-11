@@ -3,8 +3,7 @@
 Personal portfolio website built with **Next.js 15 (App Router) + TypeScript**, deployed as a
 static site to GitHub Pages.
 
-**Live:** https://itsnimadrs.github.io/Portfolio/
-
+**Live:** https://nimarajabi.cv/
 ## Features
 
 - Dark / light theme toggle (persisted in `localStorage`, no flash on load)
