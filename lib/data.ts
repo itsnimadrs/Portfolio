@@ -187,7 +187,7 @@ export const experience: ExperienceItem[] = [
   {
     date: "Oct 2025 — Present",
     title: "Laboratory Software Support Specialist",
-    company: "Rahkar Teb Azma (آزما طب راهکار)",
+    company: "Rahkar Teb Azma (راهکار طب آزما)",
     points: [
       "Providing comprehensive technical and IT-related software support for Laboratory Information Systems (LIS).",
       "Using SQL extensively for database management, query development and data reporting.",
