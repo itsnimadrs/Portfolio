@@ -23,7 +23,7 @@ export default function Experience() {
               <span className="tdate">{item.date}</span>
               {item.badge ? <span className="tbadge">{item.badge}</span> : null}
               <h3>{item.title}</h3>
-              <span className="tcompany">{item.company}</span>
+              <span className="tcompany" dir="auto">{item.company}</span>
               <ul>
                 {item.points.map((point) => (
                   <li key={point}>{point}</li>
