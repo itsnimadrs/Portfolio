@@ -314,7 +314,7 @@ section { padding: 96px 0; }
 .titem:hover::before { background: var(--acc1); box-shadow: 0 0 0 6px rgba(139, 92, 246, 0.18); }
 .tdate { font-family: var(--font-mono), monospace; font-size: 0.8rem; color: var(--acc2); letter-spacing: 1px; display: inline-block; margin-bottom: 8px; }
 .titem h3 { font-size: 1.2rem; }
-.tcompany { color: var(--acc1); font-weight: 600; font-size: 0.95rem; display: block; margin: 3px 0 12px; font-family: var(--font-grotesk), sans-serif; }
+.tcompany { color: var(--acc1); font-weight: 600; font-size: 0.95rem; display: block; margin: 3px 0 12px; font-family: var(--font-grotesk), sans-serif; unicode-bidi: isolate; }
 .titem ul { list-style: none; }
 .titem li { color: var(--muted); font-size: 0.95rem; padding-left: 22px; position: relative; margin-bottom: 7px; }
 .titem li::before { content: "▸"; position: absolute; left: 0; color: var(--acc2); }
